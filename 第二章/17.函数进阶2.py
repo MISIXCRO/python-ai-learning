@@ -1,0 +1,55 @@
+# # 函数的参数类型
+# # 加
+# def add(x, y):
+#     return x + y
+# # 减
+# def subtract(x, y):
+#     return x - y
+# # 乘
+# def multiply(x, y):
+#     return x * y
+# # 除
+# def divide(x, y):
+#     return x / y
+# # 计算
+# def calc(x, y, oper):
+#     return oper(x, y)
+#
+# print(calc(10, 20, divide))
+
+
+# 匿名函数 ------> lambda
+# 需求1: 打印一个分割线
+# def out_line():
+#     print("--------------------------------------")
+
+# out_line = lambda : print("--------------------------------------")
+# out_line()
+#
+# # 需求2: 计算两个数之和(有名称的函数 vs 匿名函数)
+# # def add(x, y):
+# #     return x + y
+#
+# add = lambda x, y : x + y
+# print(add(100,200))
+#
+#
+#
+# 需求3: 完成如下列表的排序操作, 按照每一个元素的字符个数, 从小到大排序 ;-------->列表排序调用sort()函数
+# data_list = ["C++", "C", "Python", "Jack", "PHP", "Java", "Go", "JavaScript", "Rust"]
+# print(data_list)
+#
+# data_list.sort(key=lambda item : len(item)) # 匿名函数典型的应用场景 .
+# print(data_list)
+
+# --------------------------------------------- 案例 ---------------------------------------------
+# 案例1: 计算n的阶乘
+# 递归调用(先层层递进, 再逐层回归): 指的是在函数中自己调用自己的情况 ----> 一定得有终结点
+#n的阶乘公式:f(n) = n* f(n-1)
+def jc(n):
+    if n == 1:
+        return 1
+    else:
+        return n*jc(n-1)
+result = jc(10)
+print(result)
