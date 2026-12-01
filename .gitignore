@@ -1,3 +1,10 @@
 .venv/
 .idea/
 __pycache__/
+
+# 环境变量与密钥（防 API Key 泄露）
+.env
+
+# Antigravity 本地上下文手册（含个人信息，不推 GitHub）
+AGENTS.md
+
