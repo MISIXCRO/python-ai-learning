@@ -1,6 +1,3 @@
-from ctypes import c_int16
-
-
 class LLMConfig:
     def __init__(self, name , score , price , temperature = 0.7):
         self.name = name
