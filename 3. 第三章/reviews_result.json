@@ -1,0 +1,20 @@
+[
+  {
+    "product_issue": "鞋底穿两天就开胶，质量太差",
+    "want_refund": true,
+    "anger_score": 4,
+    "action": "紧急人工介入"
+  },
+  {
+    "product_issue": "物流配送太慢，等了一个礼拜才到",
+    "want_refund": false,
+    "anger_score": 2,
+    "action": "常规客服跟进"
+  },
+  {
+    "product_issue": null,
+    "want_refund": false,
+    "anger_score": 4,
+    "action": "紧急人工介入"
+  }
+]
