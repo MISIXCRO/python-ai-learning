@@ -34,5 +34,5 @@ sh_hz_big_orders = df.loc[huge_city_df & huge_tier_df]
 sh_hz_big_orders = sh_hz_big_orders.sort_values(
     by="amount",
     ascending=False,
-)
+) #ascending=False 降序排序，=True 为升序排序
 sh_hz_big_orders.to_excel("sh_hz_big_orders.xlsx", index=False)
