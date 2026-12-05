@@ -13,6 +13,7 @@ df = df.dropna()  # 删除缺失值所在行
 df = df.dropna(subset=["review"])
 df = df[df["product"] != "测试商品"]  # 过滤掉测试商品
 
+
 # 调用deepseek
 import os
 from openai import OpenAI
@@ -60,7 +61,9 @@ for idx, row in df.iterrows():
 df["issue_type"] = issue_types
 df["risk_level"] = risk_levels
 df["summary"] = summaries
+#导出 analyzed_reviews.xlsx
 df.to_excel("analyzed_reviews.xlsx", index=False)
+#按 issue_type 分组统计并筛出打印 "高风险"
 high_risk_df = df[df["risk_level"] == "高风险"]
 print(high_risk_df)
 print(df.groupby("issue_type")["review_id"].count())
