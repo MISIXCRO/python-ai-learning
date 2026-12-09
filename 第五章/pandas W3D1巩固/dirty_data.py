@@ -19,6 +19,7 @@ print(df["amount"] >= 500)
 print(df[df["amount"] >= 500])
 
 # 任务 2（单列批量替换 .replace()）：把 city 列里的 "BJ" 统一替换成 "北京"，"SH" 统一替换成 "上海"（注意：一定要写 df["city"] = ... 接住修改结果）。
+
 df["city"] = df["city"].replace({"BJ": "北京", "SH": "上海"})
 print(df["city"])
 
