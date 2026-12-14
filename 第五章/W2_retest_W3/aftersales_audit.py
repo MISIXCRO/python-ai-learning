@@ -63,8 +63,6 @@ print("中英不统一:", eng_chi["ticket_id"].unique().tolist())
 df["status"] = df["status"].replace("refunded","已退款")
 # print(df["status"].tolist())
 
-
-
 # 漏网 2：日期倒挂（退款日期早于申请日期）→ 抓出 T3012
 apply_dt = pd.to_datetime(df["apply_date"], errors="coerce")
 refund_dt = pd.to_datetime(df["refund_date"], errors="coerce")
