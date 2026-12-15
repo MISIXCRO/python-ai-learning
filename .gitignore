@@ -12,3 +12,7 @@ AGENTS.md
 # 爬虫练习素材（体积大，无保留价值）
 第六章/csv_data/
 第六章/resources/
+
+# Eval 数据集：只排除原始大文件（zip 和解压后的 6 万条）
+W3_Dify工作流/eval_data/online_shopping_10_cats/
+W3_Dify工作流/eval_data/*.zip
